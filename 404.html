@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<title>Play</title>
+</head>
+<body>
+<script>
+  // Reached when a game address is opened before the service worker runs
+  // (first visit, forced reload). Go through the launcher.
+  var base = '/play/';
+  var match = location.pathname.slice(base.length).match(/^g\/([a-z0-9-]+)/);
+  location.replace(base + (match ? '?open=' + match[1] : ''));
+</script>
+</body>
+</html>

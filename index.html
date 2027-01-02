@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' https://apis.google.com; style-src 'self'; img-src 'self' data:; worker-src 'self'; connect-src 'self' https://identitytoolkit.googleapis.com https://securetoken.googleapis.com https://firestore.googleapis.com; frame-src https://play-page-f5938.firebaseapp.com; base-uri 'none'; form-action 'none'">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>Play</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>Play</h1>
+  <button id="signout" type="button" hidden>Sign out</button>
+</header>
+<main>
+  <p id="message" role="status"></p>
+  <section id="busy"><p>Loading…</p></section>
+  <section id="signin" hidden>
+    <p>This page is private.</p>
+    <button id="signin-button" type="button">Sign in with Google</button>
+  </section>
+  <section id="games" hidden></section>
+</main>
+<script type="module" src="app.js"></script>
+</body>
+</html>
